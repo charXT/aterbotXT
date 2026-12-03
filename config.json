@@ -1,15 +1,15 @@
 {
 	"client": {
-		"host": "charx.aternos.me",
-		"port": "57477",
-		"username": "someonexd"
+		"host": "subparanormales.aternos.me",
+		"port": "44625",
+		"username": "bloomy00"
 	},
 	
 	"! DO NOT EDIT BELOW !": "ONLY IF YOU KNOW WHAT YOU ARE DOING",
 	"logLevel": ["error", "log", "debug"],
 	"action": {
 		"commands": ["forward", "back", "left", "right", "jump"],
-		"holdDuration": 5000,
-		"retryDelay": 15000
+		"holdDuration": 6000,
+		"retryDelay": 10000
 	}
 }
